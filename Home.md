@@ -19,9 +19,10 @@ StudyInsight는 학습 데이터를 기반으로 학습 패턴 분석과 성적 
 
 | Document | Description |
 |---|---|
-| [[Getting Started](https://github.com/hyunmin726/Work/wiki/Home/Getting-Started)](Getting-Started) | 프로젝트 소개 및 실행 방법 |
-| [[Development Guide](https://github.com/hyunmin726/Work/wiki/Home/Development-Guide)](Development-Guide) | 개발 규칙 및 협업 절차 |
-| [[Troubleshooting](https://github.com/hyunmin726/Work/wiki/Home/Troubleshooting)](Troubleshooting) | 오류 해결 방법 |
+| [[Getting Started](https://github.com/hyunmin726/Work/wiki/Getting-Started)](Getting-Started) | 프로젝트 소개 및 실행 방법 |
+| [[Development Guide](https://github.com/hyunmin726/Work/wiki/Development-Guide)](Development-Guide) | 개발 규칙 및 협업 절차 |
+| [[Troubleshooting](https://github.com/hyunmin726/Work/wiki/Troubleshooting)](Troubleshooting) | 오류 해결 방법 |
+
 
 ## Development Process
 
